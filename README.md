@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/SUSHANT20o7/leetcode/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/SUSHANT20o7/leetcode/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/SUSHANT20o7/leetcode/tree/master/0560-subarray-sum-equals-k) |
+| [0704-binary-search](https://github.com/SUSHANT20o7/leetcode/tree/master/0704-binary-search) |
 | [0905-sort-array-by-parity](https://github.com/SUSHANT20o7/leetcode/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/SUSHANT20o7/leetcode/tree/master/0922-sort-array-by-parity-ii) |
 ## Two Pointers
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/SUSHANT20o7/leetcode/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/SUSHANT20o7/leetcode/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/SUSHANT20o7/leetcode/tree/master/0287-find-the-duplicate-number) |
+| [0704-binary-search](https://github.com/SUSHANT20o7/leetcode/tree/master/0704-binary-search) |
 ## Prefix Sum
 |  |
 | ------- |
